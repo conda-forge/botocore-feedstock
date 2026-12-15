@@ -1,6 +1,6 @@
 {% set python_min = "3.10" %}
-{% set version = "1.44.22" %}
-{% set hash = "4a453149555deadb4a75ec8f40147f89b1e71c5d8260a66a7f8fd0f81a7fa7b2" %}
+{% set version = "1.45.1" %}
+{% set hash = "f05c00d52dd393d1c7bebb7426c8ef27d2aed1136b31038600ec52eefdccdae4" %}
 
 package:
   name: botocore
