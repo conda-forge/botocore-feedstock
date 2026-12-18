@@ -1,6 +1,6 @@
 {% set python_min = "3.10" %}
-{% set version = "1.44.23" %}
-{% set hash = "839b05f77d46b7c2fda003c7274ae55bc3751516ad6213b707abf1687c3a6f4b" %}
+{% set version = "1.45.0" %}
+{% set hash = "d959866a2b95c403766dbf6fc3be36f7d9c08cb05bdf400d90e5e3d7adff81f7" %}
 
 package:
   name: botocore
@@ -23,7 +23,7 @@ requirements:
   run:
     - python >={{ python_min }}
     - jmespath >=0.7.1,<2.0.0
-    - python-dateutil >=2.1,<3.0.0
+    - python-dateutil >=2.1,<5
     # https://github.com/boto/botocore/pull/3034
     #- urllib3 >=1.25.4,<1.27       # [not python_geq_310]
     # https://github.com/boto/botocore/pull/3141
