@@ -1,6 +1,6 @@
 {% set python_min = "3.10" %}
-{% set version = "1.45.5" %}
-{% set hash = "7f9ce313e76d13cd78b6f32ad4de12e8e4e9d025f31c29df97dfd12ee688bda9" %}
+{% set version = "1.45.6" %}
+{% set hash = "9f5d6e7e005b4823eecaf7473332bcf6807c7894f76a69d5c022719c21d7718d" %}
 
 package:
   name: botocore
@@ -27,7 +27,7 @@ requirements:
     # https://github.com/boto/botocore/pull/3034
     #- urllib3 >=1.25.4,<1.27       # [not python_geq_310]
     # https://github.com/boto/botocore/pull/3141
-    - urllib3 >=1.25.4,!=2.2.0,<3
+    - urllib3 !=2.2.0,<3,>=1.25.4
 
 test:
   imports:
